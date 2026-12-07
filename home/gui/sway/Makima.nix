@@ -121,7 +121,6 @@
         { command = "alacritty";}
         { command = "sleep 1 && mullvad-vpn";}
         { command = "sleep 2 && firefox";}
-        { command = "sleep 3 && solaar";} 
         { command = "sleep 2 && blueman-manager";}
         { command = "sleep 4 && sidra";} 
       ];

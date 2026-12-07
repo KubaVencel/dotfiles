@@ -6,7 +6,6 @@
 
   environment.systemPackages = with pkgs;
     [
-      solaar
     ];
 
   # Thermald proactively prevents overheating on Intel CPUs 

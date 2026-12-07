@@ -14,6 +14,8 @@
       mesa-gl-headers
       mesa-demos
 
+      rimsort
+
       solaar
 
       openrgb-with-all-plugins 

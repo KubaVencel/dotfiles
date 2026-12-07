@@ -15,7 +15,7 @@
         #mapscii # Map in terminal
         asciiquarium # aquarium
         charasay
-
+        
         starfetch # Displays constellations
         onefetch # Gitfetch
         fastfetch # System information tool

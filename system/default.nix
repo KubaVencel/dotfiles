@@ -95,7 +95,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.vheac = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "video" "audio" "networkmanager" "adbusers" "wireshark" "docker" "games" ];
+    extraGroups = [ "wheel" "video" "audio" "networkmanager" "dialout" "adbusers" "wireshark" "docker" "games" ];
     shell = pkgs.fish;
   };
 
@@ -217,7 +217,12 @@
     libdrm
     mesa
     grc
-
+    usbutils
+    
+    arduino-cli
+    platformio
+    python3
+    
     exfat
     exfatprogs
     
