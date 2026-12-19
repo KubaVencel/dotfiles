@@ -122,7 +122,7 @@
         { command = "sleep 1 && mullvad-vpn";}
         { command = "sleep 2 && firefox";}
         { command = "sleep 2 && blueman-manager";}
-        { command = "sleep 4 && sidra";} 
+        { command = "sleep 4 && sidra && easyeffects";} 
       ];
 
       assigns = {

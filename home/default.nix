@@ -42,6 +42,7 @@
     gowall
     audacity
 
+    libreoffice
     thunderbird
     #protonmail-bridge-gui
     protonmail-bridge
