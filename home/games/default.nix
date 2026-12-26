@@ -9,7 +9,7 @@
 
   programs.mangohud = {
     enable = true;
-    enableSessionWide = true; # Optional: enable for all applications
+    enableSessionWide = false; # Optional: enable for all applications
   
   # Configuration settings
     settings = {

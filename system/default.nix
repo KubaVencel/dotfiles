@@ -222,7 +222,8 @@
     arduino-cli
     platformio
     python3
-    
+
+    parted
     exfat
     exfatprogs
     

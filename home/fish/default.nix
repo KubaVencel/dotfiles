@@ -20,7 +20,8 @@
     shellAliases = {
       ls = "eza --icons";
       ll = "eza --icons -l";
-      
+      lbl = "lsblk -o NAME,SIZE,FSTYPE,LABEL,PARTLABEL";
+
       cat = "bat";
       fd = "fd -Lu";
       w3m = "w3m -no-cookie -v";
